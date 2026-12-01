@@ -1,1 +1,0 @@
-var e=`practice-day`,t=`the-big-eye:practice-day-exit`;function n(){window.parent.postMessage(t,`*`)}var r=typeof window<`u`&&window.parent!==window&&new URLSearchParams(window.location.search).get(`practice-day`)===`1`;export{r as i,e as n,n as r,t};

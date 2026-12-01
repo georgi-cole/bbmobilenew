@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-DVpe7PXp.js";import{i as t,r as n}from"./practiceDayRuntime-BIuftF2F.js";/* empty css                    */var r=e();function i(){return t?(0,r.jsx)(`button`,{type:`button`,className:`practice-day-exit`,onClick:n,children:`Exit tutorial`}):null}export{i as t};

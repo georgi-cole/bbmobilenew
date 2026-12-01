@@ -1,1 +1,0 @@
-var e=null;function t(t,n){let r=e;e=t;try{return n()}finally{e=r}}function n(){return e}export{t as n,n as t};

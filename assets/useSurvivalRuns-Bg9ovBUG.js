@@ -1,0 +1,1 @@
+import{A as e,Gx as t,M as n,O as r,j as i,k as a,uS as o}from"./index-BLgiYK8T.js";var s=o(t(),1);function c(){let t=(0,s.useSyncExternalStore)(n,a);return(0,s.useEffect)(()=>{i()},[]),{...t,purchase:e,refresh:i,clearError:r}}export{c as t};
