@@ -1,1 +1,0 @@
-import{Cc as e,Fy as t,Py as n}from"./index-awX0JkkG.js";/* empty css                    */var r=e();function i(){return t?(0,r.jsx)(`button`,{type:`button`,className:`practice-day-exit`,onClick:n,children:`Exit tutorial`}):null}export{i as t};
