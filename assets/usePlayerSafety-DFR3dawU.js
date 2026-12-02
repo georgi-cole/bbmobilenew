@@ -1,0 +1,1 @@
+import{Gx as e,Qn as t,Xn as n,uS as r}from"./index-B_pAQlGY.js";var i=r(e(),1);function a(){return(0,i.useSyncExternalStore)(t,n,()=>null)}export{a as t};
