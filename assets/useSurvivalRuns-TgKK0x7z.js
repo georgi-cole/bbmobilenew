@@ -1,1 +1,0 @@
-import{A as e,Kx as t,M as n,O as r,dS as i,j as a,k as o}from"./index-Brh5Jv_C.js";var s=i(t(),1);function c(){let t=(0,s.useSyncExternalStore)(n,o);return(0,s.useEffect)(()=>{a()},[]),{...t,purchase:e,refresh:a,clearError:r}}export{c as t};

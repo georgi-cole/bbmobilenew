@@ -1,0 +1,1 @@
+import{Gn as e,Kx as t,dS as n,qn as r}from"./index-D-Rr7_ae.js";var i=n(t(),1);function a(){return(0,i.useSyncExternalStore)(r,e,()=>null)}export{a as t};
