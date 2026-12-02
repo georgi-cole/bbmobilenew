@@ -1,0 +1,1 @@
+import{$x as e,Jn as t,Kn as n,vS as r}from"./index-DD0-mev5.js";var i=r(e(),1);function a(){return(0,i.useSyncExternalStore)(t,n,()=>null)}export{a as t};
