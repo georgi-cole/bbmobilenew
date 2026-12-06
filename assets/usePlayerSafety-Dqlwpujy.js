@@ -1,0 +1,1 @@
+import{Jn as e,Kn as t,eS as n,yS as r}from"./index-DO_s-QzK.js";var i=r(n(),1);function a(){return(0,i.useSyncExternalStore)(e,t,()=>null)}export{a as t};

@@ -1,0 +1,1 @@
+import{A as e,M as t,N as n,eS as r,j as i,k as a,yS as o}from"./index-DO_s-QzK.js";var s=o(r(),1);function c(){let r=(0,s.useSyncExternalStore)(n,e);return(0,s.useEffect)(()=>{t()},[]),{...r,purchase:i,refresh:t,clearError:a}}export{c as t};
