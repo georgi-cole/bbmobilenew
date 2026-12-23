@@ -1,1 +1,0 @@
-import{a as e}from"./rolldown-runtime-DoHqwKmD.js";import{TS as t,at as n,it as r,nt as i,ot as a,rt as o}from"./index-DBVH9P-h.js";var s=e(t(),1);function c(){let e=(0,s.useSyncExternalStore)(a,o);return(0,s.useEffect)(()=>{n()},[]),{...e,purchase:r,refresh:n,clearError:i}}export{c as t};
