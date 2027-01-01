@@ -16,6 +16,10 @@
     "credits-video": {
       "revision": "fde8630b97b1badec958d72f09404186800ac3ca3038c5f4db383dc80f99ef4a",
       "bytes": 8245895
+    },
+    "credits-video-landscape": {
+      "revision": "59e053ec6f76b91e443c359f830d9ae3e8e0cda0471dad24d8a505266fd6fd49",
+      "bytes": 8202663
     }
   }
 }
