@@ -1,1 +1,0 @@
-import{i_ as e,o_ as t}from"./index-CUYbYW5C.js";var n=t(`InteractionFeedback`);function r(t){if(t)try{e.isNativePlatform()&&e.isPluginAvailable(`InteractionFeedback`)?n.lightImpact().catch(()=>void 0):typeof navigator<`u`&&typeof navigator.vibrate==`function`&&navigator.vibrate(12)}catch{}}export{r as t};
