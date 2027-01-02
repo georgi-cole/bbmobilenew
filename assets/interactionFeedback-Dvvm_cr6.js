@@ -1,0 +1,1 @@
+import{Y_ as e,q_ as t}from"./index-DRvHDDvO.js";var n=e(`InteractionFeedback`);function r(e){if(e)try{t.isNativePlatform()&&t.isPluginAvailable(`InteractionFeedback`)?n.lightImpact().catch(()=>void 0):typeof navigator<`u`&&typeof navigator.vibrate==`function`&&navigator.vibrate(12)}catch{}}export{r as t};
